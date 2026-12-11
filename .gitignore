@@ -1,0 +1,11 @@
+token
+urlsecret
+*.log
+*.sqlite3*
+*.key
+oauth-admin.json*
+*.bak*
+*.pyz
+lib/
+__pycache__/
+.env

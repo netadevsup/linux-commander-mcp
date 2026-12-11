@@ -1,0 +1,7 @@
+[Unit]
+Description=Linux Commander MCP
+[Service]
+ExecStart=/home/ubuntu/linux-commander-mcp/run.sh
+Restart=on-failure
+[Install]
+WantedBy=default.target
